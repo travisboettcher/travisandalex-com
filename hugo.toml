@@ -1,0 +1,27 @@
+baseURL = "https://travisandalex.com/"
+languageCode = "en-us"
+title = "Travis and Alex"
+enableRobotsTXT = true
+enableEmoji = true
+pygmentsUseClasses = true
+
+[taxonomies]
+  category = "categories"
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    codeFences = true
+    guessSyntax = true
+    lineNos = false
+  [markup.goldmark.renderer]
+    unsafe = true
+
+[params]
+  description = "Travel. Food. Life."
+
+[[menu.main]]
+  identifier = "home"
+  name = "Home"
+  url = "/"
+  weight = 10
