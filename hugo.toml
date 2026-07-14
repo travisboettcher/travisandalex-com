@@ -19,6 +19,7 @@ pygmentsUseClasses = true
 
 [params]
   description = "Travel. Food. Life."
+  author = "Travis"
 
 [[menu.main]]
   identifier = "home"

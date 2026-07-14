@@ -2,6 +2,7 @@
 title: "Travel in the time of Covid pt. 2"
 date: 2021-02-14
 categories: ["Travel"]
+image: "images/featured.jpg"
 ---
 
 Our first stop on our trip to Utah was Moab and the two National Parks nearby – Arches and Canyonlands. With three days, we were able to see most of what we wanted to in the two parks and had some time to relax.
@@ -9,6 +10,16 @@ Our first stop on our trip to Utah was Moab and the two National Parks nearby �
 ## Canyonlands – Island in the Sky
 
 Canyonlands is broken up into several different areas – day one in Moab was dedicated to "Island in the Sky." Our first hike was Upheaval Dome, where we sat and enjoyed a very frigid picnic of sandwiches picked up at Sweet Cravings in Moab ([link](https://www.cravemoab.com/)).
+
+![](images/01-pxl-20210123-193159715-mp-scaled.jpg)
+
+![](images/02-pxl-20210123-203124406-1-scaled.jpg)
+
+![](images/03-pxl-20210123-213600912-scaled.jpg)
+
+![](images/04-pxl-20210123-224313110-3-scaled.jpg)
+
+![](images/05-pxl-20210123-225118888-scaled.jpg)
 
 The next hike was the Grand View Point trail, which walked along the rim of the canyon and had some beautiful sights. The third and final trail of the day was Mesa Arch, which is supposed to be the place to be for sunrises – fortunately, even in mid-afternoon it was pretty cool.
 
@@ -19,6 +30,12 @@ Our accommodations for the night was an Airbnb in Paradox, CO, which is about an
 ## Arches National Park
 
 The second day in Moab, we got our fill of arches! Arches National Park has the highest concentration of natural sandstone arches in the world – and we saw our fair share of them!
+
+![](images/06-pxl-20210124-162409097-mp-scaled.jpg)
+
+![](images/07-pxl-20210124-174101779-1-scaled.jpg)
+
+![](images/08-pxl-20210124-214906487-mp-scaled.jpg)
 
 The first hike we tackled was the hike to Delicate Arch, which is a 3.4 mile moderate hike. The first part of it was deceptively easy – and then you come to this steep slickrock incline that required a couple of breaks to catch our breath. The arch itself was really impressive, and the trail was all around a good time.
 
@@ -36,4 +53,7 @@ What we found was an unplowed road, where we had to travel another 25 miles or s
 
 But it was worth it! We had the whole park to ourselves and it was so peaceful. The one hike we did (we bailed early because of yet another storm rolling in) was Slickrock Trail – which was a nice, long, meandering trail along slickrock, with views of canyons.
 
+![](images/09-pxl-20210125-173450534.jpg)
+
 The other trail that was on our radar but we didn't get to was the Chesler Park Loop Trail – a long 10 mile hike with slot canyons and a bunch of spur trails to explore. It was probably better that we didn't do this – I think when we make it back, we may end up camping along this trail to give us more time to explore!
+

@@ -2,12 +2,20 @@
 <h1>{{ .Title }}</h1>
 <section class="post-list">
   {{ range .Pages }}
+    {{ $post := . }}
     <article class="post-summary">
+      {{ with .Params.image }}
+        {{ with $post.Resources.GetMatch . }}
+          <div class="featured-image"><a href="{{ $post.RelPermalink }}"><img src="{{ .RelPermalink }}" alt=""></a></div>
+        {{ end }}
+      {{ end }}
       <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
       <p class="post-meta">
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        BY <a href="{{ "/" | absURL }}">{{ $.Site.Params.author }}</a>
+        / ON <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
       </p>
       <p>{{ .Summary }}</p>
+      <a class="read-more" href="{{ .RelPermalink }}">Read More</a>
     </article>
   {{ end }}
 </section>

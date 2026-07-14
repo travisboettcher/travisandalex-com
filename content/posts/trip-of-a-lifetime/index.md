@@ -2,9 +2,12 @@
 title: "Trip of a lifetime"
 date: 2021-03-22
 categories: ["Travel"]
+image: "images/featured.jpg"
 ---
 
 In 2015, Alex and I were able to cross maybe the top destination for both of us off our list – Japan! Not only was it our dream destination, it was our first international trip together. Alex and I took Japanese class in high school together and both really enjoy the language and culture – and we were able to immerse ourselves in that for 2 full weeks.
+
+![](images/01-imag1906-scaled.jpg)
 
 ## The Itinerary
 
@@ -24,6 +27,8 @@ I have never been able to just pick a few locations and really enjoy them – wh
 
 As you can see, it was non-stop moving – which is honestly how we usually travel, and although it can be exhausting, it was soooo much fun!
 
+![](images/02-j25.jpg)
+
 ## Language
 
 One of the common concerns I hear from people interested in traveling to Japan is language – and I have great news! If you can speak English, you will be fine! Nearly all signs we saw had English, the restaurants have English menus, and announcements at train stations (more on those later) are generally at least bilingual Japanese and English. Moreover, a lot of people we encountered were at least familiar with common English phrases. All this made for a much less stressful trip.
@@ -36,6 +41,8 @@ The second time is just an exciting story! We had just arrived in Kyoto and want
 
 An aside: the Airbnb host finally got back to us – turns out she was in South Africa (quite literally the other side of the world!) and the person who cleans the house forgot to put the key back after cleaning. It was a lot of stress, but we were glad we were able to get something figured out without too much trouble.
 
+![](images/03-imag1623-scaled.jpg)
+
 ## Trains!
 
 Let me just say this – I love trains. I can't say what it is about them, but navigating them, getting the tickets, riding them, everything about them is enjoyable. And Japan is the reason for all of this. Their system of light and high speed rails is slick! Yes, it is intimidating at first, looking at the map of the Tokyo system, but once you figure out how the map works, it's kind of fun to plan out how you're going to get from point A to point B (again, Google Maps is super helpful with this as well).
@@ -47,3 +54,4 @@ I feel like it's worth calling out the one city where we didn't use the rail a t
 All in all, I would highly suggest planning your trip using the rail system. Unless you're planning going somewhere off the grid, don't get a rental car – just ride the rail!
 
 Check out next week's post, where I'll talk about the food, some highlights from our trip, and some things I wish I had known the first time I went.
+

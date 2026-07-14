@@ -2,6 +2,7 @@
 title: "Travel in the time of Covid"
 date: 2021-02-06
 categories: ["Travel"]
+image: "images/featured.jpg"
 ---
 
 As with many people that lived through last year, we've been socially distancing, leaving the house only when needed, and cooped up since spring of 2020. Since we love traveling, this has been a struggle for us – we took a short trip camping in the fall, but haven't been on any long trips since before Covid.
@@ -27,14 +28,18 @@ An obvious choice was somewhere outdoors, away from people in general – this l
 
 Our trip to Utah was fairly uneventful, given we were driving through the mountains in the middle of winter. Once we got to Denver (glazing over Nebraska), we took I-70 through the Rocky Mountains. This can be a tough drive if the weather is bad or heading into a weekend – lots of people headed into the mountains to ski – but we had mostly smooth sailing!
 
-*(photo: "Booth Lake Trail")*
+![](images/01-pxl-20210122-194736091-scaled.jpg)
 
 We had one stop near Vail, where we attempted hiking the Booth Lake Trail. I say 'attempted' because we hadn't quite acclimated to the elevation yet, and only got maybe a half mile into the hike and had to turn around. Not a great first showing!
 
-*(photo: "Dolores River along the Unaweep Tabeguache Scenic Byway")*
+![](images/02-pxl-20210123-164324970-scaled.jpg)
 
 After an overnight in Grand Junction, we took the Unaweep Tabeguache Scenic Byway part of the way before veering off toward Utah. We encountered a bit of snow – not enough to stop us, but it would be nice to take this route again in nicer weather so we could better enjoy the scenery.
 
-*(photo: "We still got some nice views, covered in snow")*
+<figure>
+  <img src="images/03-we-still-got-some-nice-views-covered-in.jpg" alt="We still got some nice views, covered in snow">
+  <figcaption>We still got some nice views, covered in snow</figcaption>
+</figure>
 
 After half a day of driving, we made it to Canyonlands National Park for our first of many completed hikes (Booth Lake didn't count).
+

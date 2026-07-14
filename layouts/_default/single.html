@@ -1,12 +1,18 @@
 {{ define "main" }}
 <article class="post">
+  {{ with .Params.image }}
+    {{ with $.Resources.GetMatch . }}
+      <div class="featured-image"><img src="{{ .RelPermalink }}" alt=""></div>
+    {{ end }}
+  {{ end }}
   <header class="post-header">
     <h1>{{ .Title }}</h1>
     <p class="post-meta">
-      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+      BY <a href="{{ "/" | absURL }}">{{ .Site.Params.author }}</a>
+      / ON <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
       {{ with .Params.categories }}
         {{ range . }}
-          <a class="badge" href="{{ "/categories/" | relLangURL }}{{ . | urlize }}/">{{ . }}</a>
+          / IN <span class="cat"><a href="{{ "/categories/" | relLangURL }}{{ . | urlize }}/">{{ . }}</a></span>
         {{ end }}
       {{ end }}
     </p>

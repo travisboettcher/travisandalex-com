@@ -1,0 +1,26 @@
+<aside class="sidebar">
+  <div class="widget widget-about">
+    <h2 class="widget-title">About Us</h2>
+    <p>We are Travis and Alex &mdash; two regular people that love to travel, eat awesome food, and play nerdy board games.</p>
+    <p>We live in the country with our son, two dogs, a cat, and many chickens.</p>
+  </div>
+
+  <div class="widget widget-archives">
+    <h2 class="widget-title">Archives</h2>
+    <ul>
+      {{ $posts := where .Site.RegularPages "Section" "posts" }}
+      {{ range $posts.GroupByDate "January 2006" }}
+        <li>{{ .Key }}</li>
+      {{ end }}
+    </ul>
+  </div>
+
+  <div class="widget widget-categories">
+    <h2 class="widget-title">Categories</h2>
+    <ul>
+      {{ range .Site.Taxonomies.categories }}
+        <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></li>
+      {{ end }}
+    </ul>
+  </div>
+</aside>
